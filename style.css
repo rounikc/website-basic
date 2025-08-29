@@ -1,0 +1,109 @@
+@font-face {
+    font-family: "Edu NSW Act";
+    src: url(Assets/fonts/Edu_NSW_ACT_Foundation/EduNSWACTFoundation-VariableFont_wght.ttf);
+}
+
+.bg-color {
+    background-color: white;
+    font-family: "Edu NSW Act", Arial, sans-serif;
+    color: black;
+}
+
+.bg-color-dark {
+    background-color: black;
+    font-family: "Edu NSW Act", Arial, sans-serif;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 1.5em;
+    margin-bottom: 180px;
+}
+
+.bt-1 {
+    background-color: #06cdff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    /*display: flex;*/
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  
+.bt-2 {
+    background-color: #120eff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    /*display: flex;*/
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  
+.bt-3 {
+    background-color: #00ff6e;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    /*display: flex;*/
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+.switch {
+    background-color: black;
+    color: white;
+    padding: 10px 108px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    margin-bottom: 10px;
+    text-align: center;
+
+}
+
+.switch-retracted {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    margin-bottom: 10px;
+    text-align: center;
+
+}
+
+.switch-dark {
+    background-color: white;
+    color: black;
+    padding: 10px 108px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    margin-bottom: 10px;
+    text-align: center;
+
+}
+
+.switch-retracted-dark {
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    margin-bottom: 10px;
+    text-align: center;
+
+}
